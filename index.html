@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emotional Check-In Companion</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="header-main">
+        <h1>Emotional Check-In</h1>
+        <p class="tagline">A gentle, AI-assisted space to reflect on how you feel.</p>
+      </div>
+      <button id="new-chat-btn" class="btn secondary">New Chat</button>
+    </header>
+
+    <main class="chat-layout">
+      <section class="chat-card">
+        <div id="chat-window" class="chat-window" aria-live="polite" aria-label="Emotional check-in chat">
+          <!-- Messages injected by JavaScript -->
+        </div>
+        <div id="quick-replies" class="quick-replies" aria-label="Quick replies">
+          <!-- Quick reply chips injected by JavaScript -->
+        </div>
+        <form id="chat-form" class="chat-input-row" autocomplete="off">
+          <label for="user-input" class="visually-hidden">Type your response</label>
+          <textarea
+            id="user-input"
+            class="chat-input"
+            rows="1"
+            placeholder="Tip: use the quick reply buttons above"
+          ></textarea>
+          <button type="submit" class="btn primary">Send</button>
+        </form>
+      </section>
+
+      <aside class="info-panel">
+        <section class="panel-section">
+          <h2>What this tool does</h2>
+          <p>
+            This check-in asks a few short questions about your mood, stress, and recent experiences.
+            It analyzes keywords in your responses to identify your stress level and offers
+            immediate, practical self-care suggestions.
+          </p>
+        </section>
+
+        <section class="panel-section">
+          <h2>Important disclaimer</h2>
+          <p class="disclaimer">
+            This tool is for <strong>awareness and emotional support only</strong>.
+            It does <strong>not</strong> provide medical, psychological, or crisis advice and
+            is <strong>not</strong> a replacement for professional care.
+          </p>
+          <p>
+            If you are feeling unsafe, hopeless, or in crisis, please reach out to a trusted person
+            or local emergency / crisis service right away.
+          </p>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
